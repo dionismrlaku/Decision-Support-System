@@ -1,4 +1,4 @@
-# 26SS_Tierpark_Bern : Case Allocation Process
+# 26SS_CHK_FHNW : Case Allocation Process
 
 
 
